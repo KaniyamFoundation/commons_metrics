@@ -170,7 +170,7 @@
     "realName": "Sumita Roy Dutta",
     "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/User_Sumita_Roy_Dutta_At_Phortse_On_the_way_to_EBC.jpg/250px-User_Sumita_Roy_Dutta_At_Phortse_On_the_way_to_EBC.jpg",
     "uploads": 22380,
-    "editCount": 35258,
+    "editCount": 35278,
     "registration": "2015-06-15",
     "state": "West Bengal",
     "city": "Kolkata",
@@ -256,7 +256,7 @@
     "realName": "Bodhisattwa Mandal",
     "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Bodhi_at_GLAM-Wiki_2023.jpg/250px-Bodhi_at_GLAM-Wiki_2023.jpg",
     "uploads": 15399,
-    "editCount": 352702,
+    "editCount": 352709,
     "registration": "2013-09-28",
     "state": "West Bengal",
     "city": "Kolkata",
@@ -568,8 +568,8 @@
     "username": "Sourabh.biswas003",
     "realName": "Sourabh Biswas",
     "avatar": null,
-    "uploads": 5632,
-    "editCount": 11337,
+    "uploads": 5633,
+    "editCount": 11339,
     "registration": "2018-05-14",
     "state": "West Bengal",
     "city": "Siliguri",
@@ -654,7 +654,7 @@
     "realName": "Nizil Shah",
     "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Nizil_Shah_at_WikiConference_India_2023%2C_Hyderabad.jpg/250px-Nizil_Shah_at_WikiConference_India_2023%2C_Hyderabad.jpg",
     "uploads": 4899,
-    "editCount": 27895,
+    "editCount": 27896,
     "registration": "2011-04-18",
     "state": "Gujarat",
     "city": "Ahmedabad / Jamnagar",
@@ -750,8 +750,8 @@
     "username": "Tagooty",
     "realName": "Tagooty",
     "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Timothy_A_Gonsalves_Sony_Camera_Windermere_Ooty_Mar21_IMG_2338.jpg/250px-Timothy_A_Gonsalves_Sony_Camera_Windermere_Ooty_Mar21_IMG_2338.jpg",
-    "uploads": 4349,
-    "editCount": 64189,
+    "uploads": 4354,
+    "editCount": 64231,
     "registration": "2019-09-08",
     "state": "Karnataka",
     "city": "Bengaluru",
@@ -792,8 +792,8 @@
     "username": "Pavanaja",
     "realName": "Dr. U. B. Pavanaja",
     "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Pavanaja-UB.jpg/250px-Pavanaja-UB.jpg",
-    "uploads": 4318,
-    "editCount": 7444,
+    "uploads": 4319,
+    "editCount": 7446,
     "registration": "2011-01-16",
     "state": "Karnataka",
     "city": "Mangaluru / Bengaluru",
@@ -834,7 +834,7 @@
     "realName": "Satdeep Gill",
     "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Gill%2C_Satdeep_Jan_2020.jpg/250px-Gill%2C_Satdeep_Jan_2020.jpg",
     "uploads": 4106,
-    "editCount": 16611,
+    "editCount": 16628,
     "registration": "2009-10-26",
     "state": "Punjab",
     "city": "Patiala",
@@ -869,6 +869,37 @@
       }
     ],
     "notableContributions": "Commons Administrator (Sysop); spearheaded Punjab institutional partnerships and digitization of rare Panjabi literature.",
+    "hasProfilePhoto": true
+  },
+  {
+    "username": "Balajijagadesh",
+    "realName": "Balaji Jagadesh",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Balaji_at_Tamil_Wikisource_Workshop_2019.jpg/250px-Balaji_at_Tamil_Wikisource_Workshop_2019.jpg",
+    "uploads": 3063,
+    "editCount": 6268,
+    "registration": "2010-01-15",
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "region": "Southern India",
+    "groups": [
+      "autopatrolled"
+    ],
+    "qualityImages": 68,
+    "valuedImages": 18,
+    "featuredPictures": 2,
+    "primaryThemes": [
+      "Tamil Nadu Biodiversity",
+      "Western Ghats Foothills",
+      "Heritage Temples",
+      "Tamil Culture"
+    ],
+    "campaigns": [
+      "Wiki Loves Earth",
+      "Wiki Loves Monuments Tamil Nadu"
+    ],
+    "dominantLicense": "CC-BY-SA 4.0",
+    "estStorageGB": 26.2,
+    "notableContributions": "Active participant and organizer in Tamil Wikimedia community with broad coverage of regional flora and historic shrines.",
     "hasProfilePhoto": true
   },
   {
@@ -909,37 +940,6 @@
         "license": "CC BY-SA 4.0"
       }
     ],
-    "hasProfilePhoto": true
-  },
-  {
-    "username": "Balajijagadesh",
-    "realName": "Balaji Jagadesh",
-    "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Balaji_at_Tamil_Wikisource_Workshop_2019.jpg/250px-Balaji_at_Tamil_Wikisource_Workshop_2019.jpg",
-    "uploads": 2827,
-    "editCount": 5796,
-    "registration": "2010-01-15",
-    "state": "Tamil Nadu",
-    "city": "Coimbatore",
-    "region": "Southern India",
-    "groups": [
-      "autopatrolled"
-    ],
-    "qualityImages": 68,
-    "valuedImages": 18,
-    "featuredPictures": 2,
-    "primaryThemes": [
-      "Tamil Nadu Biodiversity",
-      "Western Ghats Foothills",
-      "Heritage Temples",
-      "Tamil Culture"
-    ],
-    "campaigns": [
-      "Wiki Loves Earth",
-      "Wiki Loves Monuments Tamil Nadu"
-    ],
-    "dominantLicense": "CC-BY-SA 4.0",
-    "estStorageGB": 26.2,
-    "notableContributions": "Active participant and organizer in Tamil Wikimedia community with broad coverage of regional flora and historic shrines.",
     "hasProfilePhoto": true
   },
   {
@@ -1024,8 +1024,8 @@
     "username": "Atudu",
     "realName": "Atudu",
     "avatar": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Ananya_Mondal_9944.jpg/250px-Ananya_Mondal_9944.jpg",
-    "uploads": 1810,
-    "editCount": 72862,
+    "uploads": 1811,
+    "editCount": 72872,
     "registration": "2015-07-13",
     "state": "West Bengal",
     "city": "Bankura",
